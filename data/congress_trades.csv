@@ -1,0 +1,176 @@
+politician_name,chamber,party,state,ticker,asset_description,transaction_date,disclosure_date,transaction_type,amount_range_min,amount_range_max
+Patricia Thomas,Senate,Independent,GA,GOOGL,GOOGL - Technology sector holding,2025-09-03,2026-05-22,Buy,250001,500000
+Jane Williams,House,Democrat,NC,PSX,PSX - Energy sector holding,2026-02-15,2026-02-24,Buy,50001,100000
+Mark Miller,Senate,Democrat,GA,SPG,SPG - Real Estate sector holding,2025-12-01,2025-12-18,Buy,1001,15000
+Mark Miller,Senate,Democrat,GA,LLY,LLY - Healthcare sector holding,2025-09-19,2025-10-12,Sell,1000001,5000000
+Patricia Hernandez,House,Democrat,IL,TMUS,TMUS - Telecom sector holding,2025-01-01,2025-02-06,Buy,100001,250000
+Sandra Wilson,Senate,Republican,FL,GS,GS - Finance sector holding,2024-10-30,2024-11-04,Buy,15001,50000
+James Smith,Senate,Democrat,FL,JPM,JPM - Finance sector holding,2024-07-05,2024-08-18,Sell,250001,500000
+Patricia Thomas,Senate,Independent,GA,COST,COST - Consumer Goods sector holding,2026-02-11,2026-03-12,Buy,1001,15000
+Susan Jones,House,Independent,NC,XOM,XOM - Energy sector holding,2026-02-26,2026-03-22,Buy,1000001,5000000
+Karen Johnson,House,Democrat,OH,PEP,PEP - Consumer Goods sector holding,2026-01-18,2026-08-03,Sell,50001,100000
+Patricia Hernandez,House,Democrat,IL,VZ,VZ - Telecom sector holding,2025-09-09,2025-10-20,Sell,50001,100000
+Thomas Lopez,Senate,Democrat,AZ,COP,COP - Energy sector holding,2025-12-12,2025-12-20,Buy,1000001,5000000
+Susan Williams,House,Independent,AZ,AMT,AMT - Real Estate sector holding,2025-10-04,2025-10-13,Sell,100001,250000
+Patricia Thomas,Senate,Independent,GA,GS,GS - Finance sector holding,2024-09-29,2025-01-27,Sell,15001,50000
+Patricia Rodriguez,House,Independent,WA,WFC,WFC - Finance sector holding,2024-06-05,2025-04-29,Sell,1001,15000
+Susan Jones,House,Independent,NC,NVDA,NVDA - Technology sector holding,2024-09-25,2024-10-02,Buy,250001,500000
+Karen Johnson,House,Democrat,OH,BAC,BAC - Finance sector holding,2024-08-28,2024-09-17,Sell,1000001,5000000
+Paul Lopez,House,Independent,TX,GD,GD - Defense sector holding,2024-11-15,2024-12-30,Sell,100001,250000
+Karen Johnson,House,Democrat,OH,T,T - Telecom sector holding,2025-10-02,2025-10-25,Sell,250001,500000
+Susan Williams,House,Independent,AZ,EOG,EOG - Energy sector holding,2025-05-07,2025-05-31,Buy,1001,15000
+James Moore,House,Independent,IL,PFE,PFE - Healthcare sector holding,2025-04-11,2025-04-25,Sell,1000001,5000000
+James Smith,Senate,Democrat,FL,GS,GS - Finance sector holding,2024-11-26,2024-12-30,Sell,1001,15000
+Michael Wilson,House,Republican,IL,COST,COST - Consumer Goods sector holding,2024-08-15,2024-08-23,Buy,100001,250000
+James Smith,Senate,Democrat,FL,BAC,BAC - Finance sector holding,2024-08-30,2024-10-10,Buy,250001,500000
+Mark Davis,House,Republican,IL,PSX,PSX - Energy sector holding,2025-03-24,2025-04-23,Sell,1000001,5000000
+Mark Davis,House,Republican,IL,WFC,WFC - Finance sector holding,2025-02-14,2025-03-16,Buy,50001,100000
+Susan Anderson,Senate,Democrat,OH,RTX,RTX - Defense sector holding,2024-08-07,2025-02-05,Buy,1000001,5000000
+Thomas Lopez,Senate,Democrat,AZ,VZ,VZ - Telecom sector holding,2024-07-24,2024-08-26,Sell,500001,1000000
+James Moore,House,Independent,IL,O,O - Real Estate sector holding,2024-11-15,2025-11-29,Buy,250001,500000
+Paul Lopez,House,Independent,TX,MSFT,MSFT - Technology sector holding,2024-10-19,2024-10-23,Buy,15001,50000
+Jane Williams,House,Democrat,NC,XOM,XOM - Energy sector holding,2026-02-27,2026-03-17,Buy,1001,15000
+Susan Anderson,Senate,Democrat,OH,NOC,NOC - Defense sector holding,2025-07-05,2026-03-14,Buy,1000001,5000000
+David Martinez,House,Democrat,TX,VZ,VZ - Telecom sector holding,2026-04-29,2026-11-05,Sell,500001,1000000
+Patricia Rodriguez,House,Independent,WA,GOOGL,GOOGL - Technology sector holding,2025-01-03,2025-01-25,Buy,1000001,5000000
+Susan Anderson,Senate,Democrat,OH,RTX,RTX - Defense sector holding,2024-07-11,2024-08-17,Buy,250001,500000
+Patricia Hernandez,House,Democrat,IL,O,O - Real Estate sector holding,2026-05-03,2026-06-15,Sell,500001,1000000
+James Smith,Senate,Democrat,FL,LMT,LMT - Defense sector holding,2025-08-05,2025-09-04,Sell,1001,15000
+Jane Williams,House,Democrat,NC,INTC,INTC - Technology sector holding,2024-10-31,2024-11-17,Sell,15001,50000
+Michael Wilson,House,Republican,IL,TMUS,TMUS - Telecom sector holding,2026-04-19,2026-05-19,Sell,1001,15000
+Jane Williams,House,Democrat,NC,ADBE,ADBE - Technology sector holding,2024-06-11,2024-07-23,Buy,250001,500000
+Jane Garcia,Senate,Republican,PA,C,C - Finance sector holding,2026-02-26,2026-03-14,Sell,500001,1000000
+Mark Miller,Senate,Democrat,GA,BLK,BLK - Finance sector holding,2026-01-22,2026-09-11,Buy,1000001,5000000
+Jane Garcia,Senate,Republican,PA,MSFT,MSFT - Technology sector holding,2025-03-23,2026-01-28,Buy,100001,250000
+James Moore,House,Independent,IL,CCI,CCI - Real Estate sector holding,2025-11-23,2026-02-11,Buy,500001,1000000
+Patricia Hernandez,House,Democrat,IL,SLB,SLB - Energy sector holding,2026-03-14,2026-03-30,Sell,50001,100000
+Patricia Rodriguez,House,Independent,WA,BAC,BAC - Finance sector holding,2025-02-14,2025-03-28,Buy,1000001,5000000
+Mark Miller,Senate,Democrat,GA,WFC,WFC - Finance sector holding,2025-12-17,2025-12-29,Buy,100001,250000
+Michael Wilson,House,Republican,IL,KO,KO - Consumer Goods sector holding,2026-01-20,2026-02-04,Sell,250001,500000
+Michael Wilson,House,Republican,IL,AXP,AXP - Finance sector holding,2024-06-25,2024-07-01,Buy,100001,250000
+Susan Williams,House,Independent,AZ,RTX,RTX - Defense sector holding,2024-08-13,2024-08-15,Sell,1001,15000
+Susan Williams,House,Independent,AZ,PSX,PSX - Energy sector holding,2025-04-09,2025-06-17,Sell,1001,15000
+Mark Davis,House,Republican,IL,SLB,SLB - Energy sector holding,2026-05-17,2026-06-13,Buy,1000001,5000000
+Jane Williams,House,Democrat,NC,AMT,AMT - Real Estate sector holding,2025-02-17,2025-03-26,Buy,1001,15000
+Susan Anderson,Senate,Democrat,OH,BA,BA - Defense sector holding,2026-04-22,2026-05-13,Sell,250001,500000
+Patricia Thomas,Senate,Independent,GA,PSA,PSA - Real Estate sector holding,2026-05-06,2026-12-21,Buy,1000001,5000000
+Susan Anderson,Senate,Democrat,OH,EOG,EOG - Energy sector holding,2026-04-21,2026-05-03,Sell,100001,250000
+Susan Jones,House,Independent,NC,PSX,PSX - Energy sector holding,2026-02-04,2026-03-18,Buy,1000001,5000000
+Paul Lopez,House,Independent,TX,AAPL,AAPL - Technology sector holding,2025-09-16,2025-10-17,Buy,1001,15000
+Patricia Hernandez,House,Democrat,IL,O,O - Real Estate sector holding,2025-04-29,2025-06-06,Buy,500001,1000000
+Susan Williams,House,Independent,AZ,GD,GD - Defense sector holding,2026-05-18,2026-05-26,Sell,100001,250000
+Patricia Hernandez,House,Democrat,IL,O,O - Real Estate sector holding,2026-01-14,2026-01-26,Sell,1001,15000
+Patricia Thomas,Senate,Independent,GA,ADBE,ADBE - Technology sector holding,2025-07-28,2025-07-30,Sell,1001,15000
+Sandra Wilson,Senate,Republican,FL,C,C - Finance sector holding,2024-10-28,2024-11-01,Buy,15001,50000
+Thomas Lopez,Senate,Democrat,AZ,EQIX,EQIX - Real Estate sector holding,2026-05-06,2026-06-12,Sell,500001,1000000
+Susan Anderson,Senate,Democrat,OH,RTX,RTX - Defense sector holding,2025-07-22,2025-08-28,Sell,50001,100000
+Mark Miller,Senate,Democrat,GA,MSFT,MSFT - Technology sector holding,2026-03-16,2026-04-30,Buy,15001,50000
+Susan Williams,House,Independent,AZ,CCI,CCI - Real Estate sector holding,2025-01-16,2025-02-03,Sell,1001,15000
+Mark Brown,Senate,Democrat,NC,COP,COP - Energy sector holding,2025-09-23,2025-09-29,Sell,50001,100000
+James Moore,House,Independent,IL,MSFT,MSFT - Technology sector holding,2024-07-27,2024-08-24,Sell,100001,250000
+Thomas Lopez,Senate,Democrat,AZ,VZ,VZ - Telecom sector holding,2024-07-01,2024-07-09,Buy,1000001,5000000
+James Smith,Senate,Democrat,FL,AXP,AXP - Finance sector holding,2026-01-29,2026-04-17,Buy,50001,100000
+Mark Miller,Senate,Democrat,GA,UNH,UNH - Healthcare sector holding,2026-04-17,2026-04-18,Buy,250001,500000
+James Smith,Senate,Democrat,FL,AXP,AXP - Finance sector holding,2024-11-16,2025-09-28,Sell,1000001,5000000
+David Martinez,House,Democrat,TX,KO,KO - Consumer Goods sector holding,2024-11-13,2024-12-30,Sell,100001,250000
+Patricia Hernandez,House,Democrat,IL,CCI,CCI - Real Estate sector holding,2026-01-28,2026-02-27,Sell,500001,1000000
+Susan Williams,House,Independent,AZ,BA,BA - Defense sector holding,2025-10-18,2025-11-28,Sell,1000001,5000000
+Mark Davis,House,Republican,IL,XOM,XOM - Energy sector holding,2024-08-22,2024-08-29,Buy,100001,250000
+Mark Davis,House,Republican,IL,CVX,CVX - Energy sector holding,2024-12-05,2025-01-18,Buy,1000001,5000000
+Jane Garcia,Senate,Republican,PA,JPM,JPM - Finance sector holding,2025-07-25,2025-08-22,Sell,1000001,5000000
+Helen Thomas,House,Democrat,TX,XOM,XOM - Energy sector holding,2025-10-19,2025-11-27,Buy,1001,15000
+Patricia Rodriguez,House,Independent,WA,AXP,AXP - Finance sector holding,2024-06-09,2024-07-04,Buy,100001,250000
+Thomas Lopez,Senate,Democrat,AZ,T,T - Telecom sector holding,2024-08-03,2024-10-03,Buy,15001,50000
+Thomas Lopez,Senate,Democrat,AZ,WFC,WFC - Finance sector holding,2026-01-23,2026-01-31,Buy,250001,500000
+Paul Lopez,House,Independent,TX,UNH,UNH - Healthcare sector holding,2025-10-12,2025-11-01,Buy,1001,15000
+Sandra Wilson,Senate,Republican,FL,WFC,WFC - Finance sector holding,2025-05-12,2025-06-03,Sell,15001,50000
+Jane Williams,House,Democrat,NC,GOOGL,GOOGL - Technology sector holding,2024-08-18,2024-08-29,Sell,500001,1000000
+Mark Davis,House,Republican,IL,AAPL,AAPL - Technology sector holding,2025-07-04,2025-07-23,Sell,50001,100000
+Jane Williams,House,Democrat,NC,INTC,INTC - Technology sector holding,2025-09-22,2025-09-25,Buy,250001,500000
+Mark Davis,House,Republican,IL,PEP,PEP - Consumer Goods sector holding,2024-08-29,2024-09-30,Buy,1000001,5000000
+Susan Anderson,Senate,Democrat,OH,LHX,LHX - Defense sector holding,2025-07-25,2025-08-12,Sell,250001,500000
+James Smith,Senate,Democrat,FL,JPM,JPM - Finance sector holding,2025-06-28,2025-12-12,Sell,50001,100000
+David Martinez,House,Democrat,TX,CCI,CCI - Real Estate sector holding,2025-11-01,2025-11-18,Buy,500001,1000000
+Sandra Wilson,Senate,Republican,FL,XOM,XOM - Energy sector holding,2025-11-29,2025-12-19,Sell,50001,100000
+James Moore,House,Independent,IL,MSFT,MSFT - Technology sector holding,2026-03-31,2026-04-22,Buy,1000001,5000000
+Patricia Rodriguez,House,Independent,WA,META,META - Technology sector holding,2024-12-18,2025-01-19,Sell,500001,1000000
+Mark Davis,House,Republican,IL,XOM,XOM - Energy sector holding,2024-09-15,2024-10-25,Buy,500001,1000000
+Patricia Thomas,Senate,Independent,GA,JNJ,JNJ - Healthcare sector holding,2024-11-11,2025-04-16,Buy,1000001,5000000
+Susan Jones,House,Independent,NC,LHX,LHX - Defense sector holding,2026-01-27,2026-03-11,Sell,1000001,5000000
+Susan Jones,House,Independent,NC,PLD,PLD - Real Estate sector holding,2025-08-24,2025-10-01,Sell,250001,500000
+Helen Thomas,House,Democrat,TX,WFC,WFC - Finance sector holding,2026-01-12,2026-01-31,Buy,50001,100000
+Mark Miller,Senate,Democrat,GA,LHX,LHX - Defense sector holding,2025-07-15,2025-08-17,Sell,1001,15000
+Jane Williams,House,Democrat,NC,ORCL,ORCL - Technology sector holding,2026-01-18,2026-02-07,Sell,100001,250000
+Paul Lopez,House,Independent,TX,CRM,CRM - Technology sector holding,2025-08-22,2025-09-25,Sell,250001,500000
+Thomas Lopez,Senate,Democrat,AZ,VZ,VZ - Telecom sector holding,2025-01-16,2025-09-04,Sell,500001,1000000
+Susan Anderson,Senate,Democrat,OH,PSX,PSX - Energy sector holding,2025-04-17,2025-05-23,Sell,1001,15000
+Susan Williams,House,Independent,AZ,LMT,LMT - Defense sector holding,2025-04-20,2025-04-28,Sell,1000001,5000000
+James Smith,Senate,Democrat,FL,AXP,AXP - Finance sector holding,2026-03-23,2026-04-27,Buy,1000001,5000000
+David Martinez,House,Democrat,TX,KO,KO - Consumer Goods sector holding,2025-09-04,2025-10-15,Buy,250001,500000
+Helen Thomas,House,Democrat,TX,BAC,BAC - Finance sector holding,2025-06-13,2025-07-02,Sell,500001,1000000
+Karen Johnson,House,Democrat,OH,KO,KO - Consumer Goods sector holding,2024-11-26,2024-12-20,Sell,250001,500000
+Mark Brown,Senate,Democrat,NC,PSX,PSX - Energy sector holding,2024-12-14,2025-01-01,Sell,250001,500000
+Patricia Hernandez,House,Democrat,IL,WMT,WMT - Consumer Goods sector holding,2026-05-26,2026-06-15,Sell,1000001,5000000
+Susan Jones,House,Independent,NC,GD,GD - Defense sector holding,2025-07-16,2025-08-09,Sell,15001,50000
+Thomas Lopez,Senate,Democrat,AZ,VZ,VZ - Telecom sector holding,2025-07-02,2025-07-27,Sell,50001,100000
+Mark Brown,Senate,Democrat,NC,SLB,SLB - Energy sector holding,2024-10-26,2024-11-20,Buy,50001,100000
+Mark Brown,Senate,Democrat,NC,EOG,EOG - Energy sector holding,2026-05-22,2026-06-04,Buy,1001,15000
+James Smith,Senate,Democrat,FL,GS,GS - Finance sector holding,2024-10-25,2024-11-10,Sell,1000001,5000000
+Patricia Rodriguez,House,Independent,WA,EOG,EOG - Energy sector holding,2024-06-09,2024-07-10,Buy,100001,250000
+Patricia Rodriguez,House,Independent,WA,BLK,BLK - Finance sector holding,2025-11-18,2025-12-21,Buy,500001,1000000
+Susan Williams,House,Independent,AZ,LHX,LHX - Defense sector holding,2024-06-18,2024-07-15,Buy,250001,500000
+James Smith,Senate,Democrat,FL,ABBV,ABBV - Healthcare sector holding,2025-10-19,2026-10-23,Buy,1001,15000
+Mark Miller,Senate,Democrat,GA,COP,COP - Energy sector holding,2025-04-06,2025-04-22,Buy,50001,100000
+Patricia Rodriguez,House,Independent,WA,UNH,UNH - Healthcare sector holding,2024-11-16,2025-05-28,Sell,100001,250000
+Jane Garcia,Senate,Republican,PA,TMUS,TMUS - Telecom sector holding,2025-10-26,2025-11-06,Buy,500001,1000000
+James Smith,Senate,Democrat,FL,LLY,LLY - Healthcare sector holding,2025-07-17,2025-08-29,Sell,500001,1000000
+James Smith,Senate,Democrat,FL,SPG,SPG - Real Estate sector holding,2025-07-22,2026-01-07,Buy,250001,500000
+Patricia Hernandez,House,Democrat,IL,O,O - Real Estate sector holding,2025-04-10,2025-05-10,Buy,100001,250000
+Susan Williams,House,Independent,AZ,GD,GD - Defense sector holding,2025-10-03,2025-10-10,Sell,500001,1000000
+Helen Thomas,House,Democrat,TX,SLB,SLB - Energy sector holding,2024-07-24,2024-09-01,Sell,100001,250000
+James Moore,House,Independent,IL,ADBE,ADBE - Technology sector holding,2024-07-24,2024-08-03,Sell,15001,50000
+Karen Johnson,House,Democrat,OH,XOM,XOM - Energy sector holding,2024-07-27,2024-07-28,Buy,250001,500000
+Paul Lopez,House,Independent,TX,WMT,WMT - Consumer Goods sector holding,2025-03-05,2025-04-12,Sell,100001,250000
+James Moore,House,Independent,IL,META,META - Technology sector holding,2024-11-29,2024-12-27,Sell,15001,50000
+Thomas Lopez,Senate,Democrat,AZ,TMUS,TMUS - Telecom sector holding,2025-11-10,2026-12-14,Buy,1000001,5000000
+Mark Brown,Senate,Democrat,NC,RTX,RTX - Defense sector holding,2025-01-18,2025-07-15,Sell,50001,100000
+Patricia Rodriguez,House,Independent,WA,AXP,AXP - Finance sector holding,2025-06-13,2025-07-18,Sell,100001,250000
+Mark Davis,House,Republican,IL,LLY,LLY - Healthcare sector holding,2024-07-01,2024-07-16,Buy,500001,1000000
+James Moore,House,Independent,IL,BLK,BLK - Finance sector holding,2026-05-30,2026-06-16,Sell,1000001,5000000
+Patricia Rodriguez,House,Independent,WA,MS,MS - Finance sector holding,2024-10-08,2024-11-20,Buy,100001,250000
+Mark Miller,Senate,Democrat,GA,CVX,CVX - Energy sector holding,2025-10-16,2026-03-09,Sell,100001,250000
+Paul Lopez,House,Independent,TX,SPG,SPG - Real Estate sector holding,2025-10-18,2025-11-03,Sell,50001,100000
+Paul Lopez,House,Independent,TX,META,META - Technology sector holding,2026-01-29,2026-02-19,Buy,1001,15000
+Patricia Rodriguez,House,Independent,WA,LLY,LLY - Healthcare sector holding,2025-09-30,2025-10-15,Sell,1000001,5000000
+Mark Davis,House,Republican,IL,COP,COP - Energy sector holding,2025-06-20,2025-07-16,Buy,500001,1000000
+Mark Davis,House,Republican,IL,VZ,VZ - Telecom sector holding,2024-07-08,2024-07-13,Sell,100001,250000
+Jane Garcia,Senate,Republican,PA,BLK,BLK - Finance sector holding,2024-07-08,2024-07-20,Sell,250001,500000
+Sandra Wilson,Senate,Republican,FL,TMO,TMO - Healthcare sector holding,2025-03-19,2025-04-28,Buy,250001,500000
+Mark Miller,Senate,Democrat,GA,XOM,XOM - Energy sector holding,2025-08-20,2025-09-22,Sell,100001,250000
+Jane Garcia,Senate,Republican,PA,PEP,PEP - Consumer Goods sector holding,2025-04-15,2025-05-21,Buy,15001,50000
+Jane Garcia,Senate,Republican,PA,LLY,LLY - Healthcare sector holding,2024-06-18,2024-07-14,Buy,15001,50000
+Thomas Lopez,Senate,Democrat,AZ,T,T - Telecom sector holding,2025-02-05,2025-12-24,Sell,1001,15000
+Susan Jones,House,Independent,NC,EOG,EOG - Energy sector holding,2024-12-05,2025-01-07,Sell,250001,500000
+Jane Williams,House,Democrat,NC,CVX,CVX - Energy sector holding,2025-06-09,2025-06-25,Sell,50001,100000
+Patricia Hernandez,House,Democrat,IL,MCD,MCD - Consumer Goods sector holding,2024-11-19,2024-12-04,Buy,100001,250000
+Mark Miller,Senate,Democrat,GA,O,O - Real Estate sector holding,2026-04-23,2026-05-08,Sell,15001,50000
+Susan Jones,House,Independent,NC,CVX,CVX - Energy sector holding,2025-04-04,2025-05-04,Sell,100001,250000
+Paul Lopez,House,Independent,TX,XOM,XOM - Energy sector holding,2025-09-20,2026-06-06,Buy,250001,500000
+Jane Garcia,Senate,Republican,PA,WFC,WFC - Finance sector holding,2026-01-02,2026-06-22,Buy,100001,250000
+Susan Jones,House,Independent,NC,SLB,SLB - Energy sector holding,2025-10-15,2025-11-07,Sell,1000001,5000000
+Susan Williams,House,Independent,AZ,WFC,WFC - Finance sector holding,2024-07-09,2024-08-04,Sell,1000001,5000000
+Jane Williams,House,Democrat,NC,MS,MS - Finance sector holding,2025-08-17,2025-09-08,Sell,15001,50000
+Karen Johnson,House,Democrat,OH,VZ,VZ - Telecom sector holding,2025-10-09,2025-11-01,Buy,15001,50000
+James Moore,House,Independent,IL,AAPL,AAPL - Technology sector holding,2024-10-16,2024-10-20,Sell,500001,1000000
+Mark Miller,Senate,Democrat,GA,XOM,XOM - Energy sector holding,2024-07-21,2024-08-30,Buy,50001,100000
+Paul Lopez,House,Independent,TX,AAPL,AAPL - Technology sector holding,2024-11-12,2024-11-21,Sell,500001,1000000
+Patricia Hernandez,House,Democrat,IL,EQIX,EQIX - Real Estate sector holding,2026-03-11,2026-08-22,Buy,100001,250000
+Paul Lopez,House,Independent,TX,AAPL,AAPL - Technology sector holding,2024-10-22,2024-11-22,Sell,100001,250000
+Mark Brown,Senate,Democrat,NC,TMUS,TMUS - Telecom sector holding,2025-09-28,2025-11-09,Sell,500001,1000000
+Susan Anderson,Senate,Democrat,OH,BLK,BLK - Finance sector holding,2024-08-20,2024-08-26,Sell,100001,250000
+James Moore,House,Independent,IL,INTC,INTC - Technology sector holding,2025-01-29,2025-03-04,Buy,15001,50000
+Karen Johnson,House,Democrat,OH,SLB,SLB - Energy sector holding,2025-08-03,2025-08-25,Buy,1000001,5000000
+Susan Anderson,Senate,Democrat,OH,NOC,NOC - Defense sector holding,2024-07-15,2024-11-20,Sell,50001,100000
+Patricia Thomas,Senate,Independent,GA,VZ,VZ - Telecom sector holding,2025-05-27,2025-06-03,Buy,100001,250000
+Patricia Rodriguez,House,Independent,WA,SLB,SLB - Energy sector holding,2025-06-18,2025-07-21,Buy,50001,100000
+Patricia Hernandez,House,Democrat,IL,T,T - Telecom sector holding,2024-09-02,2024-09-28,Buy,250001,500000

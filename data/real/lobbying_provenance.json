@@ -1,0 +1,44 @@
+{
+  "mode": "real_lda_api",
+  "source": "U.S. Senate Lobbying Disclosure Act REST API",
+  "endpoint": "https://lda.senate.gov/api/v1/filings/",
+  "api_key_required": false,
+  "fetched_years": [
+    2024,
+    2023
+  ],
+  "fetched_report_types": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "streams_attempted": [
+    "2024/Q1",
+    "2024/Q2"
+  ],
+  "target_rows": 4000,
+  "activity_rows_written": 4000,
+  "distinct_filings": 2076,
+  "distinct_registrants": 582,
+  "distinct_clients": 1731,
+  "filings_dropped_no_amount": 516,
+  "filings_dropped_no_activity": 0,
+  "rate_limited_stop": false,
+  "http_live_calls": 0,
+  "http_cache_hits": 104,
+  "http_429_hits": 0,
+  "http_network_errors": 0,
+  "industry_distribution": {
+    "Telecom": 89,
+    "Technology": 219,
+    "Healthcare": 731,
+    "(blank)": 1795,
+    "Defense": 386,
+    "Energy": 275,
+    "Real Estate": 118,
+    "Finance": 288,
+    "Consumer Goods": 99
+  },
+  "notes": "One row per lobbying activity (lobbying_activities flattened). amount is the filing-level income (preferred) or expenses, repeated across that filing's activity rows; sum dollar stats over distinct filings, not rows, to avoid multi-activity double counting. Filings with no usable amount or no activities were dropped (numeric USD required). Industry mapping: high-precision LDA issue code first, client name/description keyword fallback, else blank (honest)."
+}

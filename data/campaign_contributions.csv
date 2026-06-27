@@ -1,0 +1,275 @@
+politician_name,contributor_name,contributor_organization,industry_category_code,contribution_amount,contribution_date
+Patricia Thomas,Maria Williams,Horizon PAC,Consumer Goods,2500,2024-12-21
+Sandra Wilson,James Jackson,Everest Group,Finance,10000,2026-02-03
+Patricia Thomas,Charles Johnson,Cardinal Holdings,Real Estate,1000,2024-07-30
+Patricia Rodriguez,Maria Martin,Granite Advisors,Finance,1000,2025-09-22
+Mark Davis,Charles Gonzalez,Cardinal Holdings,Energy,250,2025-02-27
+David Martinez,Susan Miller,Cardinal Holdings,Consumer Goods,10000,2026-02-06
+Mark Davis,Betty Miller,Acme Capital,Finance,2500,2025-08-07
+James Smith,Betty Johnson,Beacon Partners,Finance,1000,2025-11-07
+Thomas Lopez,Mark Rodriguez,Delta Industries,Healthcare,5000,2024-06-19
+Susan Anderson,Paul Martin,Granite Advisors,Defense,250,2026-03-19
+Patricia Hernandez,Karen Martin,Cardinal Holdings,Real Estate,1000,2025-12-17
+Jane Garcia,Betty Brown,Delta Industries,Defense,1000,2025-02-26
+David Martinez,Nancy Anderson,Acme Capital,Healthcare,500,2024-11-26
+Susan Anderson,Helen Rodriguez,Acme Capital,Technology,5000,2025-08-12
+Susan Williams,Paul Gonzalez,Granite Advisors,Defense,5000,2026-02-05
+James Smith,Patricia Martin,Cardinal Holdings,Consumer Goods,500,2025-09-18
+Mark Davis,Mark Taylor,Granite Advisors,Telecom,10000,2025-03-30
+Mark Brown,Karen Garcia,Beacon Partners,Energy,10000,2025-02-17
+Paul Lopez,Helen Lopez,Horizon PAC,Real Estate,250,2024-11-01
+Susan Anderson,Michael Brown,Granite Advisors,Defense,250,2024-12-12
+Mark Davis,Betty Lopez,Everest Group,Energy,1000,2026-02-17
+Patricia Rodriguez,Karen Smith,Granite Advisors,Finance,10000,2025-08-26
+Helen Thomas,Richard Rodriguez,Delta Industries,Finance,1000,2025-04-25
+Jane Garcia,Thomas Moore,Delta Industries,Finance,1000,2026-03-18
+Susan Jones,Jane Martinez,Everest Group,Healthcare,500,2024-12-18
+Helen Thomas,Sandra Lopez,Beacon Partners,Finance,250,2025-01-03
+Karen Johnson,Mark Garcia,Cardinal Holdings,Healthcare,1000,2024-11-05
+Karen Johnson,Karen Brown,Acme Capital,Real Estate,10000,2025-12-15
+Jane Williams,Linda Martin,Acme Capital,Technology,10000,2025-03-10
+Jane Garcia,Nancy Lopez,Beacon Partners,Finance,1000,2024-11-07
+David Martinez,David Martinez,Frontier LLC,Defense,500,2024-07-25
+Mark Davis,Paul Jones,Granite Advisors,Energy,1000,2025-07-08
+Mark Davis,Linda Gonzalez,Everest Group,Energy,10000,2024-08-21
+Patricia Thomas,Sandra Thomas,Cardinal Holdings,Defense,1000,2024-07-03
+Susan Jones,Karen Jones,Frontier LLC,Technology,2500,2024-10-27
+Patricia Hernandez,Sandra Martinez,Granite Advisors,Real Estate,10000,2024-06-27
+Jane Garcia,Maria Gonzalez,Acme Capital,Telecom,5000,2025-02-18
+James Smith,Thomas Moore,Horizon PAC,Finance,250,2024-06-03
+Susan Anderson,Daniel Hernandez,Beacon Partners,Telecom,500,2025-05-18
+Mark Miller,Linda Wilson,Cardinal Holdings,Finance,5000,2026-04-06
+Mark Miller,Michael Martin,Cardinal Holdings,Finance,10000,2024-09-20
+David Martinez,Mark Gonzalez,Granite Advisors,Consumer Goods,500,2025-09-21
+Mark Miller,Helen Wilson,Horizon PAC,Energy,2500,2024-10-21
+James Moore,Robert Lopez,Horizon PAC,Technology,5000,2025-03-13
+Susan Williams,Susan Moore,Beacon Partners,Real Estate,1000,2024-11-23
+Paul Lopez,Daniel Jones,Cardinal Holdings,Technology,2500,2024-09-19
+Jane Williams,Jane Lopez,Horizon PAC,Healthcare,5000,2024-10-23
+Jane Williams,Helen Davis,Frontier LLC,Finance,250,2025-11-08
+David Martinez,Nancy Anderson,Frontier LLC,Consumer Goods,2500,2025-05-13
+Patricia Thomas,Charles Williams,Delta Industries,Finance,10000,2026-02-24
+Helen Thomas,David Taylor,Cardinal Holdings,Technology,250,2025-04-17
+Jane Garcia,Paul Taylor,Delta Industries,Finance,2500,2025-01-05
+Patricia Thomas,David Gonzalez,Beacon Partners,Telecom,250,2026-02-17
+Jane Garcia,Robert Martinez,Beacon Partners,Finance,2500,2024-09-09
+James Moore,Maria Wilson,Everest Group,Technology,250,2025-03-18
+James Smith,Linda Moore,Delta Industries,Finance,10000,2024-09-16
+Helen Thomas,Betty Rodriguez,Frontier LLC,Defense,500,2026-03-17
+Thomas Lopez,Charles Taylor,Delta Industries,Telecom,5000,2025-02-04
+Thomas Lopez,James Jackson,Everest Group,Energy,10000,2024-11-22
+Karen Johnson,Mark Martin,Frontier LLC,Consumer Goods,10000,2026-03-06
+Patricia Hernandez,Karen Thomas,Cardinal Holdings,Real Estate,5000,2025-02-19
+Mark Davis,Nancy Garcia,Cardinal Holdings,Healthcare,500,2025-08-30
+Paul Lopez,James Miller,Horizon PAC,Technology,10000,2024-10-12
+David Martinez,Paul Smith,Granite Advisors,Consumer Goods,500,2025-11-02
+Michael Wilson,James Moore,Granite Advisors,Telecom,1000,2025-11-01
+Mark Brown,Charles Taylor,Granite Advisors,Finance,1000,2026-03-05
+James Moore,Richard Taylor,Frontier LLC,Technology,2500,2024-11-22
+Michael Wilson,Helen Johnson,Granite Advisors,Defense,10000,2025-07-30
+Sandra Wilson,James Anderson,Granite Advisors,Finance,5000,2024-09-16
+James Smith,Maria Brown,Horizon PAC,Finance,2500,2024-09-28
+Patricia Thomas,Daniel Hernandez,Horizon PAC,Defense,5000,2026-05-30
+Susan Jones,Linda Gonzalez,Everest Group,Energy,500,2024-08-14
+Mark Davis,Maria Lopez,Acme Capital,Real Estate,5000,2026-02-26
+Karen Johnson,Thomas Garcia,Delta Industries,Consumer Goods,10000,2024-09-12
+Paul Lopez,Robert Anderson,Horizon PAC,Technology,500,2024-12-23
+Mark Miller,Patricia Hernandez,Horizon PAC,Energy,5000,2026-01-05
+Sandra Wilson,Nancy Jackson,Frontier LLC,Finance,10000,2024-08-05
+Jane Garcia,Nancy Jones,Frontier LLC,Defense,1000,2024-12-21
+Mark Davis,Betty Brown,Delta Industries,Telecom,500,2025-07-25
+Mark Miller,Sandra Wilson,Delta Industries,Energy,5000,2024-08-16
+Patricia Thomas,Jane Hernandez,Acme Capital,Telecom,250,2025-03-26
+David Martinez,David Davis,Horizon PAC,Consumer Goods,1000,2024-06-07
+Paul Lopez,Mark Anderson,Acme Capital,Technology,10000,2025-07-21
+Jane Williams,Nancy Hernandez,Frontier LLC,Finance,10000,2025-08-20
+Susan Williams,Nancy Moore,Delta Industries,Defense,5000,2024-08-02
+James Smith,Linda Johnson,Cardinal Holdings,Defense,1000,2025-02-03
+Helen Thomas,David Taylor,Acme Capital,Real Estate,2500,2024-06-14
+James Moore,Paul Wilson,Horizon PAC,Energy,500,2024-06-25
+Mark Davis,Charles Anderson,Cardinal Holdings,Energy,5000,2024-11-10
+James Smith,Sandra Anderson,Frontier LLC,Healthcare,2500,2025-08-17
+Susan Anderson,Richard Rodriguez,Frontier LLC,Defense,1000,2024-12-23
+Susan Williams,Michael Anderson,Everest Group,Defense,5000,2025-01-10
+Susan Anderson,Patricia Brown,Delta Industries,Technology,10000,2025-01-27
+Mark Brown,Robert Brown,Delta Industries,Energy,2500,2025-06-28
+Michael Wilson,Jane Gonzalez,Cardinal Holdings,Telecom,2500,2024-11-09
+James Smith,David Martinez,Everest Group,Real Estate,250,2026-04-14
+David Martinez,Linda Taylor,Acme Capital,Consumer Goods,1000,2025-10-05
+James Moore,Patricia Martinez,Acme Capital,Technology,1000,2026-04-14
+David Martinez,David Smith,Cardinal Holdings,Consumer Goods,250,2025-07-31
+Susan Anderson,David Moore,Granite Advisors,Healthcare,1000,2025-08-16
+Jane Williams,David Lopez,Beacon Partners,Technology,1000,2025-05-05
+Mark Davis,Thomas Brown,Granite Advisors,Energy,5000,2025-11-09
+Karen Johnson,Karen Wilson,Granite Advisors,Consumer Goods,250,2026-05-22
+Mark Miller,Maria Anderson,Frontier LLC,Energy,2500,2024-07-05
+Karen Johnson,Karen Williams,Horizon PAC,Consumer Goods,1000,2026-04-17
+Sandra Wilson,Thomas Taylor,Horizon PAC,Finance,5000,2025-09-09
+James Smith,Richard Wilson,Cardinal Holdings,Healthcare,250,2024-09-10
+David Martinez,Betty Martin,Acme Capital,Consumer Goods,10000,2024-06-11
+Helen Thomas,Charles Thomas,Delta Industries,Finance,250,2026-01-07
+Patricia Rodriguez,Sandra Thomas,Delta Industries,Healthcare,1000,2026-04-15
+Michael Wilson,Linda Brown,Beacon Partners,Telecom,500,2025-02-26
+Paul Lopez,Sandra Moore,Delta Industries,Technology,500,2025-12-15
+Susan Anderson,Michael Moore,Horizon PAC,Defense,10000,2026-04-02
+Michael Wilson,Susan Brown,Horizon PAC,Telecom,250,2025-12-22
+Mark Davis,Sandra Davis,Horizon PAC,Energy,1000,2025-05-12
+Sandra Wilson,Charles Davis,Everest Group,Real Estate,250,2025-09-24
+Patricia Hernandez,Linda Davis,Granite Advisors,Finance,250,2024-10-23
+Helen Thomas,Richard Martinez,Horizon PAC,Finance,1000,2026-03-05
+David Martinez,Maria Moore,Frontier LLC,Consumer Goods,250,2026-03-23
+Mark Miller,Richard Thomas,Everest Group,Energy,500,2024-06-30
+Patricia Hernandez,Jane Anderson,Delta Industries,Real Estate,1000,2025-03-30
+Mark Brown,Nancy Thomas,Acme Capital,Finance,500,2025-08-09
+David Martinez,Mark Thomas,Granite Advisors,Finance,250,2025-06-14
+Sandra Wilson,Susan Brown,Cardinal Holdings,Finance,250,2025-06-23
+Patricia Rodriguez,Robert Smith,Horizon PAC,Finance,10000,2025-12-08
+Michael Wilson,Sandra Wilson,Cardinal Holdings,Technology,10000,2025-04-23
+James Smith,Susan Smith,Frontier LLC,Finance,1000,2026-03-24
+Thomas Lopez,Helen Miller,Cardinal Holdings,Technology,5000,2025-07-04
+Thomas Lopez,David Martinez,Everest Group,Energy,1000,2024-06-10
+Paul Lopez,David Anderson,Granite Advisors,Technology,1000,2025-06-29
+Susan Anderson,Sandra Davis,Acme Capital,Defense,10000,2026-01-03
+Jane Garcia,Daniel Taylor,Cardinal Holdings,Finance,2500,2025-01-07
+Karen Johnson,David Gonzalez,Horizon PAC,Consumer Goods,10000,2025-11-25
+Mark Davis,Daniel Jones,Granite Advisors,Real Estate,10000,2025-07-26
+Karen Johnson,Sandra Brown,Beacon Partners,Consumer Goods,5000,2025-11-22
+Susan Jones,Richard Johnson,Granite Advisors,Healthcare,500,2025-01-11
+David Martinez,Thomas Brown,Cardinal Holdings,Consumer Goods,500,2024-11-28
+Patricia Thomas,Thomas Williams,Horizon PAC,Real Estate,5000,2025-04-20
+Jane Williams,Susan Rodriguez,Beacon Partners,Technology,10000,2025-03-02
+Mark Davis,Karen Martin,Granite Advisors,Energy,2500,2025-06-29
+Thomas Lopez,Susan Martin,Frontier LLC,Telecom,2500,2025-11-17
+Mark Brown,Jane Moore,Cardinal Holdings,Real Estate,500,2025-04-11
+Patricia Thomas,Michael Martin,Granite Advisors,Finance,500,2025-11-02
+Paul Lopez,Mark Miller,Horizon PAC,Technology,500,2024-07-05
+Michael Wilson,Patricia Hernandez,Acme Capital,Energy,500,2026-02-28
+James Smith,Michael Anderson,Frontier LLC,Finance,10000,2025-01-27
+Mark Brown,Karen Martinez,Acme Capital,Finance,5000,2024-07-11
+Mark Davis,Linda Williams,Horizon PAC,Energy,500,2025-03-13
+Jane Williams,Nancy Lopez,Beacon Partners,Technology,5000,2024-07-06
+Karen Johnson,Nancy Smith,Granite Advisors,Consumer Goods,10000,2024-09-11
+Patricia Rodriguez,Richard Garcia,Beacon Partners,Consumer Goods,5000,2025-09-28
+Jane Williams,Richard Garcia,Everest Group,Real Estate,10000,2024-06-05
+Helen Thomas,Michael Johnson,Cardinal Holdings,Finance,5000,2024-07-30
+Michael Wilson,Maria Hernandez,Cardinal Holdings,Telecom,250,2026-04-19
+Susan Jones,Patricia Jones,Frontier LLC,Telecom,2500,2024-09-09
+Susan Williams,Paul Garcia,Horizon PAC,Defense,10000,2024-06-09
+Mark Brown,Patricia Martinez,Horizon PAC,Telecom,1000,2025-08-13
+Jane Williams,Jane Garcia,Beacon Partners,Technology,2500,2024-12-18
+Helen Thomas,David Wilson,Frontier LLC,Finance,10000,2025-07-09
+Mark Davis,Karen Lopez,Granite Advisors,Energy,250,2026-02-28
+Mark Brown,David Johnson,Delta Industries,Energy,10000,2024-12-05
+James Smith,Mark Davis,Delta Industries,Telecom,1000,2025-02-06
+Sandra Wilson,Daniel Williams,Cardinal Holdings,Finance,250,2024-10-08
+Helen Thomas,Jane Gonzalez,Frontier LLC,Technology,10000,2025-07-22
+James Smith,Maria Davis,Granite Advisors,Finance,2500,2025-06-09
+Susan Williams,Paul Johnson,Horizon PAC,Defense,1000,2026-05-23
+Patricia Rodriguez,David Lopez,Horizon PAC,Telecom,5000,2025-05-13
+Patricia Thomas,Richard Jackson,Everest Group,Finance,1000,2024-12-22
+Patricia Thomas,Betty Smith,Beacon Partners,Technology,250,2025-12-22
+James Moore,Michael Thomas,Frontier LLC,Consumer Goods,10000,2025-01-08
+James Smith,Betty Martin,Horizon PAC,Finance,250,2026-03-12
+Helen Thomas,Sandra Jackson,Beacon Partners,Consumer Goods,250,2025-03-13
+Susan Williams,Karen Brown,Cardinal Holdings,Real Estate,500,2025-07-24
+Thomas Lopez,Karen Thomas,Horizon PAC,Telecom,1000,2024-11-05
+Susan Anderson,Jane Wilson,Acme Capital,Real Estate,500,2024-08-25
+Susan Anderson,Thomas Williams,Horizon PAC,Defense,5000,2025-11-18
+Mark Miller,Jane Williams,Acme Capital,Energy,250,2024-08-14
+Sandra Wilson,Nancy Williams,Granite Advisors,Consumer Goods,10000,2024-11-29
+Jane Williams,Betty Williams,Cardinal Holdings,Telecom,10000,2025-07-09
+Susan Jones,Karen Jones,Granite Advisors,Defense,500,2025-08-22
+Patricia Rodriguez,Maria Johnson,Everest Group,Healthcare,250,2025-04-12
+Susan Williams,Linda Taylor,Frontier LLC,Defense,2500,2025-03-30
+Karen Johnson,Thomas Gonzalez,Horizon PAC,Healthcare,2500,2024-07-06
+Karen Johnson,Jane Thomas,Frontier LLC,Finance,250,2025-08-03
+Patricia Thomas,Susan Williams,Cardinal Holdings,Energy,10000,2025-05-28
+Karen Johnson,Betty Brown,Delta Industries,Consumer Goods,1000,2024-07-15
+Patricia Thomas,Linda Jackson,Horizon PAC,Consumer Goods,10000,2025-08-30
+Karen Johnson,Helen Taylor,Delta Industries,Consumer Goods,5000,2024-10-15
+Susan Jones,Daniel Martin,Delta Industries,Energy,250,2024-12-08
+Patricia Thomas,Maria Jones,Horizon PAC,Finance,5000,2025-10-13
+Helen Thomas,Sandra Brown,Beacon Partners,Telecom,5000,2026-01-16
+Jane Garcia,Mark Smith,Everest Group,Telecom,250,2025-03-17
+Mark Miller,Maria Rodriguez,Everest Group,Energy,500,2024-08-20
+Mark Miller,Michael Garcia,Everest Group,Finance,1000,2024-06-05
+Mark Brown,Sandra Martin,Everest Group,Technology,250,2025-06-23
+Sandra Wilson,Robert Smith,Acme Capital,Finance,500,2026-04-15
+Patricia Rodriguez,Karen Jackson,Granite Advisors,Finance,250,2024-12-08
+Patricia Thomas,Michael Johnson,Frontier LLC,Finance,2500,2024-08-30
+Michael Wilson,Maria Smith,Everest Group,Real Estate,250,2025-11-11
+Patricia Thomas,Patricia Thomas,Granite Advisors,Finance,1000,2025-07-06
+Karen Johnson,Nancy Smith,Granite Advisors,Telecom,10000,2025-10-25
+Susan Anderson,Daniel Anderson,Horizon PAC,Defense,500,2025-06-06
+Patricia Hernandez,Sandra Hernandez,Everest Group,Real Estate,5000,2024-12-27
+Jane Garcia,Thomas Gonzalez,Everest Group,Finance,1000,2026-04-16
+Mark Davis,Karen Garcia,Horizon PAC,Healthcare,2500,2025-07-10
+Sandra Wilson,Susan Jackson,Beacon Partners,Energy,10000,2026-03-15
+James Moore,Karen Brown,Everest Group,Finance,250,2025-07-01
+Mark Miller,Paul Williams,Cardinal Holdings,Energy,250,2025-07-20
+Jane Garcia,Robert Johnson,Frontier LLC,Healthcare,1000,2025-01-11
+Patricia Rodriguez,Michael Hernandez,Acme Capital,Energy,250,2025-11-01
+Susan Williams,Daniel Martinez,Cardinal Holdings,Finance,500,2025-11-22
+Sandra Wilson,Patricia Johnson,Everest Group,Finance,250,2025-04-20
+Susan Anderson,Daniel Moore,Delta Industries,Defense,10000,2024-06-30
+David Martinez,Susan Johnson,Everest Group,Consumer Goods,5000,2024-10-04
+Michael Wilson,Linda Miller,Delta Industries,Telecom,2500,2025-05-16
+James Smith,Michael Williams,Granite Advisors,Finance,5000,2025-05-28
+Helen Thomas,Patricia Martinez,Frontier LLC,Technology,5000,2025-07-25
+Susan Williams,Charles Anderson,Horizon PAC,Defense,2500,2025-12-12
+Patricia Thomas,Mark Rodriguez,Frontier LLC,Technology,5000,2024-11-27
+James Smith,Thomas Davis,Beacon Partners,Finance,250,2025-07-10
+Jane Garcia,Karen Jackson,Cardinal Holdings,Finance,10000,2025-07-16
+Patricia Rodriguez,James Wilson,Acme Capital,Defense,500,2026-03-16
+Thomas Lopez,Thomas Jones,Granite Advisors,Telecom,1000,2026-04-19
+James Smith,Nancy Taylor,Acme Capital,Consumer Goods,1000,2025-10-03
+Mark Miller,Richard Martin,Cardinal Holdings,Energy,5000,2026-02-26
+Patricia Hernandez,Jane Lopez,Horizon PAC,Energy,1000,2024-07-12
+Paul Lopez,Richard Lopez,Beacon Partners,Energy,5000,2025-10-18
+Thomas Lopez,Thomas Anderson,Beacon Partners,Telecom,10000,2025-09-12
+Susan Anderson,Daniel Miller,Delta Industries,Defense,1000,2025-07-26
+Patricia Rodriguez,Nancy Anderson,Frontier LLC,Real Estate,5000,2025-09-25
+Michael Wilson,Betty Brown,Beacon Partners,Healthcare,500,2026-01-28
+David Martinez,Robert Moore,Horizon PAC,Consumer Goods,2500,2025-04-01
+Sandra Wilson,Maria Martinez,Everest Group,Finance,250,2024-12-25
+Sandra Wilson,James Smith,Cardinal Holdings,Finance,10000,2026-01-12
+David Martinez,Charles Wilson,Frontier LLC,Consumer Goods,500,2025-07-29
+Mark Brown,Linda Taylor,Horizon PAC,Energy,2500,2025-08-26
+Karen Johnson,Helen Thomas,Delta Industries,Consumer Goods,1000,2025-01-30
+Susan Williams,David Martinez,Acme Capital,Defense,250,2025-08-24
+Paul Lopez,Susan Lopez,Acme Capital,Technology,10000,2025-10-03
+James Smith,Maria Garcia,Everest Group,Real Estate,1000,2025-02-26
+Susan Williams,Mark Miller,Horizon PAC,Technology,2500,2026-02-17
+Susan Anderson,Jane Miller,Cardinal Holdings,Defense,5000,2025-02-20
+Susan Williams,James Davis,Horizon PAC,Real Estate,500,2024-10-07
+Mark Davis,Jane Martinez,Granite Advisors,Defense,2500,2025-04-30
+Jane Garcia,Mark Rodriguez,Horizon PAC,Finance,5000,2024-07-05
+Susan Anderson,Richard Jones,Granite Advisors,Defense,500,2025-06-29
+Susan Williams,Robert Anderson,Everest Group,Healthcare,1000,2025-06-10
+Susan Jones,Helen Jackson,Beacon Partners,Finance,250,2024-09-15
+Mark Davis,Daniel Williams,Everest Group,Energy,1000,2025-09-17
+Mark Miller,Maria Johnson,Horizon PAC,Energy,500,2025-03-08
+David Martinez,Jane Miller,Everest Group,Consumer Goods,5000,2026-03-19
+Jane Williams,Daniel Miller,Everest Group,Technology,250,2026-01-14
+Paul Lopez,Betty Martinez,Beacon Partners,Technology,500,2025-04-12
+Patricia Hernandez,Sandra Jackson,Everest Group,Telecom,500,2026-04-10
+James Moore,James Lopez,Everest Group,Defense,2500,2025-04-18
+Jane Williams,Betty Lopez,Cardinal Holdings,Technology,1000,2025-03-04
+Sandra Wilson,Robert Thomas,Frontier LLC,Finance,5000,2025-12-13
+Patricia Thomas,David Jones,Cardinal Holdings,Finance,10000,2025-07-07
+Helen Thomas,Jane Wilson,Cardinal Holdings,Healthcare,250,2025-10-06
+Patricia Rodriguez,Nancy Jones,Frontier LLC,Consumer Goods,10000,2026-03-13
+David Martinez,David Rodriguez,Granite Advisors,Finance,500,2025-06-28
+James Smith,Sandra Hernandez,Beacon Partners,Finance,500,2026-04-17
+Thomas Lopez,Karen Garcia,Granite Advisors,Telecom,2500,2024-12-03
+Susan Jones,James Jones,Beacon Partners,Healthcare,250,2024-10-06
+Susan Anderson,Paul Taylor,Delta Industries,Defense,1000,2025-06-04
+Susan Anderson,Daniel Smith,Horizon PAC,Defense,250,2024-12-04
+Mark Brown,Michael Jones,Beacon Partners,Energy,2500,2025-07-05
+David Martinez,Richard Wilson,Acme Capital,Telecom,500,2026-01-14
+Karen Johnson,James Jones,Beacon Partners,Consumer Goods,1000,2025-07-17
+Mark Brown,Mark Johnson,Delta Industries,Real Estate,500,2025-03-31
+Patricia Thomas,Charles Miller,Acme Capital,Finance,10000,2026-01-17
+Susan Williams,Michael Thomas,Granite Advisors,Consumer Goods,10000,2024-11-28
+James Smith,Nancy Thomas,Acme Capital,Finance,250,2024-08-20
+Helen Thomas,Thomas Jackson,Horizon PAC,Healthcare,2500,2025-11-13
